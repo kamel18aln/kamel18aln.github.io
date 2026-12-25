@@ -14,7 +14,11 @@ let x = null, active = null, raf = 0, resetTimer = 0;
 
 function layout() {
   const vw = document.documentElement.clientWidth, vh = innerHeight;
-  if (small.matches) { actor.style.setProperty('--h', '112px'); return { left: 40, right: vw - 40 }; }
+  if (small.matches) {
+    const tablet = matchMedia('(min-width:700px) and (min-height:700px)').matches, edge = tablet ? 68 : 36;
+    actor.style.setProperty('--h', tablet ? '138px' : '96px');
+    return { left: edge, right: vw - edge };
+  }
   const lane = Math.min(400, Math.max(250, vw * .27));
   actor.style.setProperty('--h', Math.round(Math.min(vh * .6, lane * 1.5, 600)) + 'px');
   const edge = Math.max(0, (vw - 1440) / 2);

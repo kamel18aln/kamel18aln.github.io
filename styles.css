@@ -263,3 +263,41 @@ dd{margin:0}
 .demo-box:focus{outline:none}
 .demo-mail{margin:.5rem 0 1rem}
 .demo-mail a{font:400 clamp(1.35rem,5.4vw,2.1rem)/1.2 "Lalezar",sans-serif;text-decoration-color:var(--maroon);text-underline-offset:.15em}
+
+/* Phone: Kamel stands a little lower so he covers less text */
+@media (max-width:860px){
+  .bubble{left:44px;width:calc(100vw - 100px)}
+  .flip .bubble{right:44px}
+  .msg{min-height:0}
+}
+/* Touch screens: buttons don't stay dark after a tap */
+@media (hover:none){
+  .btn:hover,.bar-cv:hover{background:transparent;color:var(--ink)}
+  .btn.solid:hover{background:var(--maroon);border-color:var(--maroon);color:#fff}
+  .door:hover{transform:none}
+}
+/* iPad held upright */
+@media (min-width:700px) and (max-width:860px){
+  h2{font-size:3.3rem}
+  .lead{font-size:1.2rem}
+  .bar{padding-inline:40px;gap:1.5rem}
+  .bar nav{display:flex;gap:1.4rem}
+  [data-side=right] .wrap,[data-side=left] .wrap{padding:72px 40px 130px}
+  [data-side] .wrap.hero{padding-top:48px;padding-bottom:110px}
+  .opts,.doors,.versus,.facts,.online{grid-template-columns:1fr 1fr}
+  .door{min-height:270px}
+  .papers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;margin:0;padding:0;gap:12px}
+  .paper{padding:14px 10px 12px}
+  .ch{grid-template-columns:1fr}
+  .photo-demo{grid-template-columns:240px 1fr}
+  .skills div{grid-template-columns:210px 1fr}
+  .tour-tabs{flex-wrap:wrap;overflow:visible;margin-inline:0;padding:0}
+  .mail{grid-template-columns:200px 1fr}
+  .inbox{flex-direction:column}
+  .inbox button{flex:none;padding:.95rem 1.1rem}
+  .inbox small{display:block}
+}
+@media (min-width:700px) and (max-width:860px) and (min-height:700px){
+  .bubble{left:60px;width:max-content;max-width:calc(100vw - 190px);font-size:1.0625rem;padding:.5rem 1.2rem}
+  .flip .bubble{right:60px}
+}
