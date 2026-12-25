@@ -259,3 +259,7 @@ dd{margin:0}
   .go{margin-top:.6rem}
   #tour-cap{min-height:0}
 }
+.demo-box{max-width:560px;margin-top:1rem;padding:1.4rem 1.6rem .6rem;background:#fff;border-radius:3px;scroll-margin-bottom:110px}
+.demo-box:focus{outline:none}
+.demo-mail{margin:.5rem 0 1rem}
+.demo-mail a{font:400 clamp(1.35rem,5.4vw,2.1rem)/1.2 "Lalezar",sans-serif;text-decoration-color:var(--maroon);text-underline-offset:.15em}

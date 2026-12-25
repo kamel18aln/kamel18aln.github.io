@@ -271,8 +271,16 @@ msg.addEventListener('click', e => {
 });
 openMail(0, true);
 
-/* ---------- Copy email ---------- */
-$('#copy').addEventListener('click', async () => {
-  try { await navigator.clipboard.writeText('kalnasser07@gmail.com'); $('#copied').textContent = 'Copied. Paste it into your email app.'; react('thumb', 'Got it! Talk soon.'); }
-  catch { $('#copied').textContent = "Couldn't copy it here. Select the address above instead."; }
+/* ---------- Copy email, and the demo button ---------- */
+const copyEmail = (btn, out) => $(btn).addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText('kalnasser07@gmail.com'); $(out).textContent = 'Copied. Paste it into your email app.'; react('thumb', 'Got it! Talk soon.'); }
+  catch { $(out).textContent = "Couldn't copy it here. Select the address above instead."; }
+});
+copyEmail('#copy', '#copied');
+copyEmail('#demo-copy', '#demo-copied');
+$('#demo').addEventListener('click', e => {
+  const box = $('#demo-box');
+  box.hidden = !box.hidden;
+  e.currentTarget.setAttribute('aria-expanded', !box.hidden);
+  if (!box.hidden) { box.focus({ preventScroll: true }); box.scrollIntoView({ block: 'nearest' }); react('thumb', "Email me and I'll show you!"); }
 });
