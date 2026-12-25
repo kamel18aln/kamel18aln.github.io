@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamel Alnasser, computer science student and software builder</title>
+<meta name="description" content="Kamel Alnasser is a computer science student in British Columbia who built Shiftly, an exam generator professors have used. Looking for a software development or IT internship.">
+<meta name="theme-color" content="#F7B938">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="bar-name" href="#top">Kamel Alnasser</a>
+  <nav aria-label="Main">
+    <a href="#shiftly">Shiftly app</a>
+    <a href="#teaching">n8n teaching</a>
+    <a href="#about">About</a>
+  </nav>
+  <a class="bar-cv" href="#contact">Contact me</a>
+</header>
+
+<main id="main">
+
+<section id="top" class="sheet gold" data-side="right" data-pose="explain" data-say="Hey, I'm Kamel! Quick quiz before you scroll.">
+  <div class="wrap hero">
+    <h1>Kamel Alnasser</h1>
+    <p class="lead">Computer science student in British Columbia. I build software that saves people time, and I'm looking for a software or IT internship.</p>
+    <div class="actions">
+      <a class="btn solid" href="#work">See my work</a>
+      <a class="btn" href="mailto:kalnasser07@gmail.com">Email me</a>
+    </div>
+    <fieldset class="quiz" id="quiz">
+      <legend>Who is Kamel Alnasser?</legend>
+      <div class="opts">
+        <button type="button" data-a="A"><i>A</i><span>A computer science student at UFV</span></button>
+        <button type="button" data-a="B"><i>B</i><span>The maker of Shiftly, an exam app professors have used</span></button>
+        <button type="button" data-a="C"><i>C</i><span>Someone who taught automation online for free</span></button>
+        <button type="button" data-a="D"><i>D</i><span>All of the above</span></button>
+      </div>
+      <p class="quiz-out" role="status"></p>
+    </fieldset>
+  </div>
+</section>
+
+<section id="work" class="sheet lilac" data-side="left" data-pose="explain" data-say="One is an app, one is teaching. Pick a paper!">
+  <div class="wrap">
+    <h2>I've coded many things. These two are for people.</h2>
+    <p class="lead">I do coding projects at university too. These two I did outside of it, on my own time, and they're the ones people can see, use and learn from.</p>
+    <div class="doors">
+      <a class="door d-blue" href="#shiftly">
+        <strong>Shiftly</strong>
+        <span class="kind">An app I built</span>
+        <span>For teachers. It writes, shuffles and prints their exams, or puts them online.</span>
+        <span class="go">See the app</span>
+      </a>
+      <a class="door d-pink" href="#teaching">
+        <strong>Teaching n8n</strong>
+        <span class="kind">People I taught</span>
+        <span>For anyone curious. Free online lessons on making computers do the boring work.</span>
+        <span class="go">See the teaching</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="shiftly" class="sheet blue" data-side="right" data-pose="laptop" data-say="All three papers are the same. Press Shuffle!">
+  <div class="wrap">
+    <h2>Shiftly, the exam app I built</h2>
+    <p class="lead">I saw teachers change and shuffle every exam by hand. Shiftly does it for them: the same questions, a new order for each version, and an answer key for every one.</p>
+    <div class="demo-bar">
+      <button class="btn solid" id="shuffle" type="button">Shuffle the exam</button>
+      <label class="tick"><input type="checkbox" id="showkey"><span>Show the answer keys</span></label>
+    </div>
+    <p class="hint" id="demo-status" role="status">Tap any question to follow it across all three papers.</p>
+    <div class="papers" id="papers"></div>
+  </div>
+</section>
+
+<section id="story" class="sheet sky" data-side="left" data-pose="explain" data-say="This is the idea behind Shiftly.">
+  <div class="wrap">
+    <h2>Do the work once. Shiftly repeats it.</h2>
+    <p class="lead">Learning object-oriented programming, I saw that when you repeat the same steps, you can put them in one function and just call it. For teachers, that function is Shiftly.</p>
+    <div class="versus">
+      <div>
+        <h3>By hand, for every version</h3>
+        <ol><li>Change the order of the questions</li><li>Move the answers around</li><li>Fix the numbers and letters</li><li>Write a new answer key</li></ol>
+      </div>
+      <div class="once">
+        <h3>With Shiftly, once</h3>
+        <ol><li>Add your questions</li><li>Choose how many versions</li></ol>
+        <p>It does the rest, this time and every time after.</p>
+      </div>
+    </div>
+    <p class="measure"><strong>Around 5 professors have used it.</strong> They described it as a time and effort saver. It isn't launched yet, so I share it privately, in person.</p>
+
+    <h3 data-line="These are screenshots of the real app.">A look inside the app</h3>
+    <div class="tour">
+      <div class="tour-tabs" role="tablist" aria-label="Shiftly screens">
+        <button role="tab" id="t0" aria-controls="tour-panel" aria-selected="true">Write it</button>
+        <button role="tab" id="t1" aria-controls="tour-panel" aria-selected="false" tabindex="-1">Place the photo</button>
+        <button role="tab" id="t2" aria-controls="tour-panel" aria-selected="false" tabindex="-1">Pick questions</button>
+        <button role="tab" id="t3" aria-controls="tour-panel" aria-selected="false" tabindex="-1">Set up the paper</button>
+        <button role="tab" id="t4" aria-controls="tour-panel" aria-selected="false" tabindex="-1">Check each paper</button>
+        <button role="tab" id="t5" aria-controls="tour-panel" aria-selected="false" tabindex="-1">Class report</button>
+        <button role="tab" id="t6" aria-controls="tour-panel" aria-selected="false" tabindex="-1">Student's phone</button>
+      </div>
+      <div id="tour-panel" role="tabpanel" aria-labelledby="t0" tabindex="0">
+        <div class="shots" id="shots"><img src="img/app-editor.webp" width="1696" height="1058" alt="Shiftly's question editor: a question with a photo of a plant cell, four choices, and the correct one selected"></div>
+        <div id="tour-cap"></div>
+      </div>
+    </div>
+
+    <h3 data-line="Choose a photo and move it around!">The hard part: photos, questions and answers</h3>
+    <p class="measure">A photo has to stay with its question and its answers, even after everything is shuffled. Doing that by hand was hard for teachers. So I made it simple: they choose the photo they want and where it goes, and Shiftly keeps it all together. Try it.</p>
+    <div class="photo-demo">
+      <div class="photo-tools">
+        <fieldset>
+          <legend>Choose a photo</legend>
+          <div class="thumbs" id="thumbs">
+            <button type="button" data-p="0" aria-pressed="true"><img src="img/q-cell.webp" alt="Plant cell" width="700" height="470"></button>
+            <button type="button" data-p="1" aria-pressed="false"><img src="img/q-triangle.webp" alt="Triangle" width="700" height="470"></button>
+            <button type="button" data-p="2" aria-pressed="false"><img src="img/q-circuit.webp" alt="Electric circuit" width="700" height="400"></button>
+          </div>
+        </fieldset>
+        <fieldset id="places">
+          <legend>Where should it go?</legend>
+          <label class="tick"><input type="radio" name="place" value="under"><span>Under the question</span></label>
+          <label class="tick"><input type="radio" name="place" value="beside" checked><span>Next to the question</span></label>
+          <label class="tick"><input type="radio" name="place" value="after"><span>After the answers</span></label>
+        </fieldset>
+        <button type="button" class="btn" id="mixone">Shuffle the answers</button>
+      </div>
+      <div class="sheet-q beside" id="sheetq" aria-live="polite">
+        <p class="sq-t"></p><img alt="" class="sq-i"><ol class="sq-a"></ol>
+      </div>
+    </div>
+
+    <h3 data-line="Works with any AI you like.">Already have questions? Any AI can bring them in</h3>
+    <div class="ai">
+      <div>
+        <ol class="steps">
+          <li><strong>Copy the prompt.</strong> Shiftly has it ready. It tells the AI exactly how to write the questions.</li>
+          <li><strong>Give it to any AI</strong> with your old exam: Claude, Gemini, ChatGPT or another one.</li>
+          <li><strong>Paste the answer back.</strong> Shiftly checks it and tells you how many questions it found.</li>
+        </ol>
+        <p>Save it once and the teacher has that question bank forever, ready for every new exam. Photos are added afterwards.</p>
+      </div>
+      <img src="img/app-ai.webp" width="1222" height="945" loading="lazy" alt="Shiftly's AI window: copy the instructions, paste the AI's answer, then save. It found 4 questions.">
+    </div>
+
+    <h3 data-line="Yes, it does fractions. And limits!">It understands maths symbols</h3>
+    <p class="measure">Fractions, roots, powers, limits, integrals, matrices and Greek letters. Teachers type them in LaTeX, the way AI tools already write maths, and Shiftly turns them into real equations in Word.</p>
+    <div class="online">
+      <figure>
+        <figcaption><b>What the teacher types</b>Shiftly shows how it will look right under the question.</figcaption>
+        <img src="img/math-type.webp" width="760" height="640" loading="lazy" alt="A limit question typed in LaTeX in Shiftly, with the finished equation shown below it">
+      </figure>
+      <figure>
+        <figcaption><b>What goes on the exam</b>Clean equations in the questions and the answers.</figcaption>
+        <img src="img/math-print.webp" width="768" height="647" loading="lazy" alt="A calculus test with a square root fraction, a quadratic equation, a limit and an integral">
+      </figure>
+    </div>
+
+    <h3 data-line="Two options, so every teacher is happy.">The other hard part: putting an exam online</h3>
+    <p class="measure">Making the web page was tricky, because teachers need different things. So Shiftly gives them two options.</p>
+    <div class="online">
+      <figure>
+        <figcaption><b>A simple page</b>One HTML file with the questions and photos, ready to open or share. No answers and no grading.</figcaption>
+        <img src="img/app-simple.webp" width="1064" height="896" loading="lazy" alt="A simple exam web page made by Shiftly, with a photo question and four choices">
+      </figure>
+      <figure>
+        <figcaption><b>A full online exam</b>Shiftly gives the teacher every step to set it up with Google. Students take it online, and multiple choice is graded for them.</figcaption>
+        <img src="img/app-steps.webp" width="846" height="716" loading="lazy" alt="Shiftly's step-by-step instructions for publishing a graded exam with Google">
+      </figure>
+    </div>
+    <p class="measure made"><strong>Made with</strong> Python and Tkinter for the desktop app, python-docx for Word files, and an HTML page with Google Apps Script for online exams. It runs on Windows.</p>
+    <p><a class="btn" href="mailto:kalnasser07@gmail.com?subject=Shiftly%20demo">Ask me for a demo</a></p>
+  </div>
+</section>
+
+<section id="teaching" class="sheet pink" data-side="right" data-pose="explain" data-say="New project! This one is about people.">
+  <div class="wrap">
+    <h2>Teaching n8n to people online</h2>
+    <p class="lead">This one isn't an app I made. It's teaching. I showed people online, for free, how to build automations with n8n, a tool that connects apps so they work on their own.</p>
+
+    <h3>What I learned from teaching</h3>
+    <dl class="skills lessons">
+      <div><dt>Finding people</dt><dd>Getting people interested and bringing them in to learn.</dd></div>
+      <div><dt>Helping it click</dt><dd>Turning technical steps into simple words, then showing them live on Zoom.</dd></div>
+      <div><dt>Managing time</dt><dd>Planning the sessions and keeping everyone on track.</dd></div>
+    </dl>
+
+    <h3 data-line="Pick an email. The AI drafts, you're the boss.">The example I taught with: an AI email assistant</h3>
+    <p class="measure">It sorts incoming mail, drafts a reply, and flags the ones it isn't sure about so a person can check. Try it.</p>
+
+    <ol class="flow" id="flow">
+      <li>Email arrives</li><li>Sorted</li><li>AI drafts</li><li>You check</li><li>Sent</li>
+    </ol>
+
+    <div class="mail">
+      <div class="inbox" id="inbox" role="group" aria-label="Practice inbox"></div>
+      <div class="msg" id="msg"></div>
+    </div>
+    <p class="hint">This is a practice version with made-up emails. Nothing is really sent.</p>
+  </div>
+</section>
+
+<section id="about" class="sheet green" data-side="left" data-pose="stand" data-say="A short part about me, promise.">
+  <div class="wrap">
+    <h2>What I know, and where I've used it</h2>
+    <dl class="skills">
+      <div><dt>Python</dt><dd>The whole Shiftly desktop app: windows, shuffling, Word export</dd></div>
+      <div><dt>JavaScript</dt><dd>Shiftly's online exams and their grading</dd></div>
+      <div><dt>n8n</dt><dd>The email assistant, and teaching other people to build with it</dd></div>
+      <div><dt>Working with AI</dt><dd>I'm good at using AI, and I use it to turn my ideas into real things</dd></div>
+      <div><dt>Java, C++, TypeScript</dt><dd>Also in my toolbox, with object-oriented programming and algorithms</dd></div>
+    </dl>
+    <div class="facts">
+      <div>
+        <h3>For fun</h3>
+        <p>I like creating things for myself: cool tools, websites, and whatever idea I want to try next.</p>
+      </div>
+      <div>
+        <h3>Studying</h3>
+        <p>Bachelor of Science in Computer Science, University of the Fraser Valley. Expected December 2029.</p>
+      </div>
+      <div>
+        <h3>Volunteering</h3>
+        <p>Community and cultural events: handling entry cash and balancing it, setting up venues, and helping guests find their way.</p>
+      </div>
+      <div>
+        <h3>Speaking</h3>
+        <p><span class="ar" lang="ar" dir="rtl">مرحبا</span> Arabic, fluent. English, conversational.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="sheet gold" data-side="right" data-pose="thumb" data-say="You made it to the end. Let's talk!">
+  <div class="wrap">
+    <h2>Got an internship? I'd love to hear about it.</h2>
+    <p class="lead">I'm looking for software development or IT internships. I'm based in Coquitlam, British Columbia.</p>
+    <p class="mailto"><a href="mailto:kalnasser07@gmail.com">kalnasser07@gmail.com</a></p>
+    <div class="actions">
+      <button class="btn solid" id="copy" type="button">Copy my email</button>
+      <a class="btn" href="https://www.linkedin.com/in/kamel-al-nasser-1b50312b8" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p role="status" id="copied" class="hint"></p>
+  </div>
+</section>
+</main>
+
+<div id="actor" aria-hidden="true">
+  <div class="bubble"><p></p></div>
+  <div class="body"><img src="img/stand.webp" alt=""><div class="walk"></div></div>
+</div>
+<div class="ground" aria-hidden="true"></div>
+<script src="app.js"></script>
+</body>
+</html>
